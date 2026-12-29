@@ -1,9 +1,9 @@
 using System.Net;
 using System.Net.NetworkInformation;
 
-using PingSample.Services;
+using SamplePing.Services;
 
-namespace PingSample.UnitTest.Services;
+namespace SamplePing.UnitTest.Services;
 
 public class PingSenderTests
 {

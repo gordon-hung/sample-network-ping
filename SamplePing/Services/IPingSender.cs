@@ -1,6 +1,6 @@
 using System.Net;
 
-namespace PingSample.Services;
+namespace SamplePing.Services;
 
 /// <summary>
 /// Sends ICMP echo requests. Wraps <see cref="System.Net.NetworkInformation.Ping"/> so the controller can be unit tested.

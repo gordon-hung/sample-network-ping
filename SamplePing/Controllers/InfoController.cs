@@ -4,7 +4,7 @@ using System.Net.Sockets;
 using System.Reflection;
 using Microsoft.AspNetCore.Mvc;
 
-namespace PingSample.Controllers;
+namespace SamplePing.Controllers;
 
 [Route("api/[controller]")]
 [ApiController]

@@ -6,7 +6,7 @@ using DnsClient;
 
 using Microsoft.AspNetCore.Mvc;
 
-using PingSample.Services;
+using SamplePing.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 

@@ -1,6 +1,6 @@
-﻿# ghlearning-network-ping-sample
+﻿# sample-network-ping
 
-[![.NET](https://github.com/gordon-hung/ghlearning-network-ping-sample/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-network-ping-sample/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-network-ping-sample) [![codecov](https://codecov.io/gh/gordon-hung/ghlearning-network-ping-sample/graph/badge.svg)](https://codecov.io/gh/gordon-hung/ghlearning-network-ping-sample)
+[![.NET](https://github.com/gordon-hung/sample-network-ping/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-network-ping/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-network-ping) [![codecov](https://codecov.io/gh/gordon-hung/sample-network-ping/graph/badge.svg)](https://codecov.io/gh/gordon-hung/sample-network-ping)
 
 **English** | [繁體中文](README.zh-TW.md)
 
@@ -24,8 +24,8 @@ ping google.com
 
 | Project | Responsibility |
 |---|---|
-| `PingSample` | Web API. `PingController` resolves the domain and pings it `count` times. `Services/IPingSender` wraps `Ping` (implemented by `PingSender`) and returns a `PingResult`, so the controller can be tested. |
-| `PingSample.UnitTest` | Unit tests for the controllers and for `PingSender` (pings the loopback address). |
+| `SamplePing` | Web API. `PingController` resolves the domain and pings it `count` times. `Services/IPingSender` wraps `Ping` (implemented by `PingSender`) and returns a `PingResult`, so the controller can be tested. |
+| `SamplePing.UnitTest` | Unit tests for the controllers and for `PingSender` (pings the loopback address). |
 
 ## API
 
@@ -43,10 +43,10 @@ Prerequisite: [.NET 11 SDK](https://dotnet.microsoft.com/download).
 dotnet restore
 dotnet build
 dotnet test
-dotnet run --project PingSample
+dotnet run --project SamplePing
 ```
 
-Open `/swagger` to try the API, or use `PingSample/PingSample.http`.
+Open `/swagger` to try the API, or use `SamplePing/SamplePing.http`.
 
 ## Custom ping payloads on Linux
 

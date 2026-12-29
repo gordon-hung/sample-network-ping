@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-network-ping-sample**.
+Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **sample-network-ping**.
 
 ## Read the README first
 
@@ -15,12 +15,12 @@ The README explains what this sample demonstrates, how it is organised and how t
 
 ## Repository facts
 
-- GitHub: `gordon-hung/ghlearning-network-ping-sample`
-- Solution: `PingSample.sln`
+- GitHub: `gordon-hung/sample-network-ping`
+- Solution: `SamplePing.sln`
 - Target framework: .NET 11 (`net11.0`), defined once in `Directory.Build.props` together with `ImplicitUsings` and `Nullable`. Do not add `<TargetFramework>` to individual project files.
 - Projects:
-  - `PingSample.UnitTest/PingSample.UnitTest.csproj` (tests)
-  - `PingSample/PingSample.csproj` (web)
+  - `SamplePing.UnitTest/SamplePing.UnitTest.csproj` (tests)
+  - `SamplePing/SamplePing.csproj` (web)
 
 ## Build and test
 

@@ -21,7 +21,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\PingSample\PingSample.csproj" />
+    <ProjectReference Include="..\SamplePing\SamplePing.csproj" />
   </ItemGroup>
 
 </Project>

@@ -4,9 +4,9 @@ using Microsoft.AspNetCore.Hosting;
 
 using NSubstitute;
 
-using PingSample.Controllers;
+using SamplePing.Controllers;
 
-namespace PingSample.UnitTest.Controllers;
+namespace SamplePing.UnitTest.Controllers;
 
 public class InfoControllerTests
 {

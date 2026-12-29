@@ -1,0 +1,11 @@
+@SamplePing_HostAddress = http://localhost:5078
+
+GET {{SamplePing_HostAddress}}/api/info
+Accept: application/json
+
+###
+
+GET {{SamplePing_HostAddress}}/ping/google.com?count=4
+Accept: application/json
+
+###

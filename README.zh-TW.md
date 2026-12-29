@@ -1,6 +1,6 @@
-﻿# ghlearning-network-ping-sample
+﻿# sample-network-ping
 
-[![.NET](https://github.com/gordon-hung/ghlearning-network-ping-sample/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-network-ping-sample/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-network-ping-sample) [![codecov](https://codecov.io/gh/gordon-hung/ghlearning-network-ping-sample/graph/badge.svg)](https://codecov.io/gh/gordon-hung/ghlearning-network-ping-sample)
+[![.NET](https://github.com/gordon-hung/sample-network-ping/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-network-ping/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-network-ping) [![codecov](https://codecov.io/gh/gordon-hung/sample-network-ping/graph/badge.svg)](https://codecov.io/gh/gordon-hung/sample-network-ping)
 
 [English](README.md) | **繁體中文**
 
@@ -24,8 +24,8 @@ ping google.com
 
 | 專案 | 職責 |
 |---|---|
-| `PingSample` | Web API。`PingController` 解析網域後 ping `count` 次。`Services/IPingSender` 包裝 `Ping`（實作為 `PingSender`）並回傳 `PingResult`，讓 controller 可以測試。 |
-| `PingSample.UnitTest` | Controller 與 `PingSender`（ping 本機迴路位址）的單元測試。 |
+| `SamplePing` | Web API。`PingController` 解析網域後 ping `count` 次。`Services/IPingSender` 包裝 `Ping`（實作為 `PingSender`）並回傳 `PingResult`，讓 controller 可以測試。 |
+| `SamplePing.UnitTest` | Controller 與 `PingSender`（ping 本機迴路位址）的單元測試。 |
 
 ## API
 
@@ -43,10 +43,10 @@ ping google.com
 dotnet restore
 dotnet build
 dotnet test
-dotnet run --project PingSample
+dotnet run --project SamplePing
 ```
 
-開啟 `/swagger` 試用 API，或使用 `PingSample/PingSample.http`。
+開啟 `/swagger` 試用 API，或使用 `SamplePing/SamplePing.http`。
 
 ## Linux 上的自訂 ping 承載資料
 

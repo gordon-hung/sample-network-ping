@@ -9,10 +9,10 @@ using Microsoft.AspNetCore.Mvc;
 
 using NSubstitute;
 
-using PingSample.Controllers;
-using PingSample.Services;
+using SamplePing.Controllers;
+using SamplePing.Services;
 
-namespace PingSample.UnitTest.Controllers;
+namespace SamplePing.UnitTest.Controllers;
 
 public class PingControllerTests
 {

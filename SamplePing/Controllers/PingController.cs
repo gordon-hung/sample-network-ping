@@ -2,9 +2,9 @@
 using DnsClient;
 using Microsoft.AspNetCore.Mvc;
 
-using PingSample.Services;
+using SamplePing.Services;
 
-namespace PingSample.Controllers;
+namespace SamplePing.Controllers;
 
 [Route("[controller]")]
 [ApiController]

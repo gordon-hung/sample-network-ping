@@ -1,7 +1,7 @@
 using System.Net;
 using System.Net.NetworkInformation;
 
-namespace PingSample.Services;
+namespace SamplePing.Services;
 
 /// <summary>
 /// <see cref="IPingSender"/> implementation backed by <see cref="Ping"/>.

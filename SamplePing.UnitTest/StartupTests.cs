@@ -4,9 +4,9 @@ using System.Net.NetworkInformation;
 using DnsClient;
 using Microsoft.Extensions.DependencyInjection;
 using NSubstitute;
-using PingSample.Services;
+using SamplePing.Services;
 
-namespace PingSample.UnitTest;
+namespace SamplePing.UnitTest;
 
 public class StartupTests
 {
