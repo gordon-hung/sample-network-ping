@@ -1,6 +1,6 @@
 ﻿# sample-network-ping
 
-[![.NET](https://github.com/gordon-hung/sample-network-ping/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-network-ping/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-network-ping) [![codecov](https://codecov.io/gh/gordon-hung/sample-network-ping/graph/badge.svg)](https://codecov.io/gh/gordon-hung/sample-network-ping)
+[![.NET](https://github.com/gordon-hung/sample-network-ping/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-network-ping/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-network-ping) [![codecov](https://codecov.io/gh/gordon-hung/sample-network-ping/graph/badge.svg)](https://codecov.io/gh/gordon-hung/sample-network-ping) [![Quality gate status](https://sonarcloud.io/api/project_badges/measure?project=gordon-hung_sample-network-ping&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=gordon-hung_sample-network-ping)
 
 [English](README.md) | **繁體中文**
 
