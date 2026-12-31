@@ -31,7 +31,7 @@ ping google.com
 
 | Method | Route | Description |
 |---|---|---|
-| GET | `/ping/{domain}?queryType=A&count=4` | Streams `Reply from {address}: Bytes=.. Time=..ms TTL=..` for every request, or `Ping failed.`. Requests are one second apart. `{domain}` may be a host name or an IP address; an unresolvable host returns `Ping request could not find host {domain}.`. |
+| GET | `/ping/{domain}?queryType=A&count=4` | Streams `Reply from {address}: Bytes=.. Time=..ms TTL=..` for every request, or `Ping failed.`. Requests are one second apart. `count` must be between 1 and 100, otherwise the response is `400 Bad Request`. `{domain}` may be a host name or an IP address; an unresolvable host returns `Ping request could not find host {domain}.`. |
 | GET | `/api/info` | Machine name, host name, host IP, environment, OS version and processor count. |
 | GET | `/healthz` | Health check. |
 

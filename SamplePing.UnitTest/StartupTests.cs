@@ -47,6 +47,26 @@ public class StartupTests
 		await sender.Received(1).SendAsync(IPAddress.Parse("192.0.2.1"), TimeSpan.FromSeconds(5), Arg.Any<CancellationToken>());
 	}
 
+	[Theory]
+	[InlineData(0)]
+	[InlineData(101)]
+	[InlineData(int.MaxValue)]
+	public async Task Ping_WhenCountIsOutOfRange_ReturnsBadRequestWithoutPinging(int count)
+	{
+		var sender = Substitute.For<IPingSender>();
+		sender.SendAsync(Arg.Any<IPAddress>(), Arg.Any<TimeSpan>(), Arg.Any<CancellationToken>())
+			.Returns(new PingResult(IPAddress.Parse("192.0.2.1"), 32, 7, 64, IPStatus.Success));
+		await using var factory = new IsolatedAppFactory(services => services
+			.AddSingleton(sender)
+			.AddSingleton(Substitute.For<ILookupClient>()));
+		using var client = factory.CreateClient();
+
+		using var response = await client.GetAsync($"/ping/192.0.2.1?count={count}", HttpCompletionOption.ResponseHeadersRead);
+
+		Assert.Equal(HttpStatusCode.BadRequest, response.StatusCode);
+		await sender.DidNotReceiveWithAnyArgs().SendAsync(default!, default, default);
+	}
+
 	[Fact]
 	public async Task Services_ResolveToTheRealImplementations()
 	{

@@ -1,4 +1,5 @@
-﻿using System.Net;
+﻿using System.ComponentModel.DataAnnotations;
+using System.Net;
 using DnsClient;
 using Microsoft.AspNetCore.Mvc;
 
@@ -10,6 +11,8 @@ namespace SamplePing.Controllers;
 [ApiController]
 public class PingController : ControllerBase
 {
+	private const int MaxCount = 100;
+
 	/// <summary>
 	/// Gets the ping asynchronous.
 	/// </summary>
@@ -17,7 +20,7 @@ public class PingController : ControllerBase
 	/// <param name="pingSender">The ping sender.</param>
 	/// <param name="domain">The domain.</param>
 	/// <param name="queryType">Type of the query.</param>
-	/// <param name="count">The count.</param>
+	/// <param name="count">The count, from 1 to 100.</param>
 	/// <returns></returns>
 	[HttpGet("{domain}")]
 	public async IAsyncEnumerable<string> GetPingAsync(
@@ -25,8 +28,10 @@ public class PingController : ControllerBase
 		[FromServices] IPingSender pingSender,
 		string domain = "google.com",
 		[FromQuery] string queryType = "A",
-		[FromQuery] int count = 4)
+		[FromQuery][Range(1, MaxCount)] int count = 4)
 	{
+		// Out-of-range values are rejected by model validation; the cap also bounds direct calls.
+		var pingCount = Math.Min(count, MaxCount);
 		var ttl = 0;
 
 		// Ping the host continuously
@@ -70,6 +75,6 @@ public class PingController : ControllerBase
 				delay: TimeSpan.FromSeconds(1),
 				cancellationToken: HttpContext.RequestAborted)
 				.ConfigureAwait(false);
-		} while (ttl < count);
+		} while (ttl < pingCount);
 	}
 }

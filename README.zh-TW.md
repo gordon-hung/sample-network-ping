@@ -31,7 +31,7 @@ ping google.com
 
 | 方法 | 路由 | 說明 |
 |---|---|---|
-| GET | `/ping/{domain}?queryType=A&count=4` | 每次要求以串流回傳 `Reply from {address}: Bytes=.. Time=..ms TTL=..`，失敗時回傳 `Ping failed.`。每次要求間隔一秒。`{domain}` 可為主機名稱或 IP 位址；無法解析的主機回傳 `Ping request could not find host {domain}.`。 |
+| GET | `/ping/{domain}?queryType=A&count=4` | 每次要求以串流回傳 `Reply from {address}: Bytes=.. Time=..ms TTL=..`，失敗時回傳 `Ping failed.`。每次要求間隔一秒。`count` 必須介於 1 到 100，否則回傳 `400 Bad Request`。`{domain}` 可為主機名稱或 IP 位址；無法解析的主機回傳 `Ping request could not find host {domain}.`。 |
 | GET | `/api/info` | 機器名稱、主機名稱、主機 IP、執行環境、作業系統版本與處理器數量。 |
 | GET | `/healthz` | 健康檢查。 |
 
