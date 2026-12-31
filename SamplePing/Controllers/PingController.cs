@@ -41,7 +41,7 @@ public class PingController : ControllerBase
 		{
 			var result = await lookupClient.QueryAsync(
 				query: domain,
-				queryType: (QueryType)Enum.Parse(typeof(QueryType), queryType),
+				queryType: Enum.Parse<QueryType>(queryType),
 				cancellationToken: HttpContext.RequestAborted)
 				.ConfigureAwait(false);
 
